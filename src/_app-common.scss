@@ -1,0 +1,61 @@
+@import '@nativescript/theme/core';
+@import '@nativescript/theme/default';
+
+// Place any CSS rules you want to apply on both iOS and Android here.
+// This is where the vast majority of your CSS code goes.
+
+// Font icon class
+.fab {
+  font-family: 'Font Awesome 5 Brands', 'fa-brands-400';
+  font-weight: 400;
+}
+
+.fas {
+  font-family: 'Font Awesome 5 Free', 'fa-solid-900';
+  font-weight: 900;
+}
+
+.far {
+  font-family: 'Font Awesome 5 Free', 'fa-regular-400';
+  font-weight: 400;
+}
+
+// Common page class
+.page__content {
+  &-icon,
+  &-placeholder {
+    color: const(grey);
+    font-size: 20;
+    vertical-align: center;
+    horizontal-align: center;
+  }
+
+  &-icon {
+    font-size: 72;
+    vertical-align: top;
+    margin-top: 20%;
+  }
+}
+
+// Drawer navigation custom styles
+.nt-drawer__header-image {
+  color: const(grey);
+}
+
+.biblioteca-bar { background-color: #312E81; color: white; }
+.bar-title { color: white; font-size: 20; font-weight: bold; text-align: center; }
+.menu-icon { color: white; font-size: 22; text-align: center; vertical-align: middle; }
+.biblioteca-page { background-color: #F1F5F9; color: #1E293B; }
+.encabezado { padding: 18; }
+.titulo { font-size: 25; font-weight: bold; color: #312E81; margin-bottom: 8; }
+.libro-card { background-color: white; color: #1E293B; padding: 15; margin: 6 12; border-radius: 12; }
+.libro-titulo { font-size: 18; font-weight: bold; color: #312E81; }
+.libro-autor { color: #475569; margin-top: 4; }
+.libro-categoria { color: #4338CA; margin: 5 0; }
+.principal { background-color: #312E81; color: white; border-radius: 10; }
+.favorito { background-color: #F59E0B; color: #1E293B; border-radius: 10; }
+.campo { background-color: white; color: #1E293B; padding: 12; border-radius: 8; }
+.mensaje { color: #475569; padding: 10; text-align: center; }
+
+.secundario { background-color: #E0E7FF; color: #312E81; border-radius: 10; }
+.principal, .favorito, .secundario { min-height: 48; }
