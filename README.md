@@ -2,6 +2,10 @@
 
 Aplicación móvil Android con NativeScript 9.1, Angular 22, TypeScript 6 y NgRx Store 22.0.1. Proyecto del módulo 3: HTTP, persistencia y Redux.
 
+## Repositorio del servidor
+
+[BookAPI — Node.js y Express](https://github.com/juniorrosales2020jr-beep/BookAPI). El servidor debe ejecutarse junto con Ngrok; GitHub aloja el código, no el servicio HTTP.
+
 ## Instalación en Windows (CMD)
 
 1. En el proyecto independiente BookAPI, ejecuta `npm ci` y `npm start`.
@@ -21,6 +25,6 @@ Aplicación móvil Android con NativeScript 9.1, Angular 22, TypeScript 6 y NgRx
 
 ## Verificación y limitaciones
 
-La versión funcional anterior a los acabados finales fue comprobada por el usuario en el emulador: catálogo, búsqueda, guardado y listado de favoritos, Leer ahora, Inicio, edición de nombre y persistencia de favoritos y nombre tras reinicio. Los cambios visuales finales requieren una nueva compilación y prueba Android. No se ha probado iOS; SQLite depende de Android. No se requieren Effects para las acciones síncronas.
+La versión funcional anterior a los acabados finales fue comprobada por el usuario en el emulador: catálogo, búsqueda, guardado y listado de favoritos, Leer ahora, Inicio, edición de nombre y persistencia de favoritos y nombre tras reinicio. El usuario confirmó posteriormente la ejecución de los acabados finales en Android. No se ha probado iOS; SQLite depende de Android. No se requieren Effects para las acciones síncronas.
 
-La instalación anterior reportó 26 vulnerabilidades (14 moderadas, 9 altas, 3 críticas). Ejecutar `npm audit` y `npm audit --omit=dev` para revisar el estado actual; no aplicar arreglos forzados sin evaluar compatibilidad. No se han actualizado dependencias en esta revisión. No publicar credenciales ni claves de firma.
+La instalación anterior reportó 26 vulnerabilidades (14 moderadas, 9 altas, 3 críticas). Ejecutar `npm audit` y `npm audit --omit=dev` para revisar el estado actual; no aplicar arreglos forzados sin evaluar compatibilidad. La auditoría de producción posterior (`npm audit --omit=dev`) reportó 8 vulnerabilidades: 7 moderadas y 1 alta. Se conservan las versiones actuales para evitar incompatibilidades; las vulnerabilidades siguen pendientes de corrección. No se recomienda distribuir esta versión en producción sin una revisión y actualización controlada. No se han actualizado dependencias en esta revisión. No publicar credenciales ni claves de firma.
